@@ -1,0 +1,50 @@
+site_name: Fulkor Lib
+site_description: Datapack reference and guides for Fulkor Lib (Origins Brilliance)
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - scheme: slate
+      toggle: {icon: material/brightness-4, name: Light mode}
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+validation:
+  links:
+    anchors: warn
+nav:
+  - Home: index.md
+  - Datapack reference:
+      - Overview: datapack/index.md
+      - Core (origin, condition, damage): datapack/core.md
+      - HUD and icons: datapack/hud.md
+      - Elements and reactions: datapack/elements.md
+      - Commands and options: datapack/commands.md
+      - Stats and artifacts: datapack/stats-artifacts.md
+      - Aura, events, modify_damage: datapack/conditions-events.md
+      - Effects, camera, listening: datapack/effects-camera.md
+      - Domains: datapack/domains.md
+      - Parties and questlines: datapack/parties-quests.md
+      - Items and sounds: datapack/items-sounds.md
+      - Hunts and memosprites: datapack/hunts-memosprites.md
+      - Teams (experimental): datapack/teams.md
+      - Fields: datapack/fields.md
+  - Step-by-step guides:
+      - Start here: guide/index.md
+      - A domain: guide/domain.md
+      - An artifact set: guide/artifact-set.md
+      - Parties: guide/parties.md
+      - Troubleshooting: guide/troubleshooting.md
