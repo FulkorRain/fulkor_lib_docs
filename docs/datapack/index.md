@@ -1,6 +1,6 @@
 # Fulkor Lib: datapack reference
 
-Everything Fulkor Lib adds for origin datapacks made with 0vergrown's Origins / Apoli.
+Everything Apoli related.
 
 | Kind | Id | What it is |
 |---|---|---|
@@ -8,15 +8,15 @@ Everything Fulkor Lib adds for origin datapacks made with 0vergrown's Origins / 
 | Entity condition | `fulkor_lib:genshin_info` | Checks an entity's genshin_info |
 | Entity action | `fulkor_lib:genshin_damage` | A Genshin hit on the entity itself |
 | Bi-entity action | `fulkor_lib:genshin_damage` | A Genshin hit from the actor on the target |
-| Extra field on any power | `"genshin_hud"` | Puts the power on the Genshin ability HUD |
-| Extra field on any power | `"field"` | Teams (experimental): when a team character's power works (on / off / dual field) |
-| Extra field on any power | `"show_off_field"` | Teams (experimental): show the power's Apoli bar under its benched character's name |
+| Extra field on any power | `"genshin_hud"` | Allows the power to grab sprite of the selected HUD depending on Genshin Info |
+| Extra field on any power | `"field"` | Teams: when a team character's power works (on / off / dual field) |
+| Extra field on any power | `"show_off_field"` | Teams: show the power's Apoli bar under its off-field character's name |
 | Entity + bi-entity actions | `fulkor_lib:genshin_heal`, `fulkor_lib:genshin_shield` | Heal / shield with stat scaling and Healing / Shield Strength |
 | Entity + bi-entity action | `fulkor_lib:set_health` | Health set to an exact value (not a heal, not a hit) |
-| Entity actions | `fulkor_lib:modify_attribute`, `apply_power` | Stacking / timed buffs on any attribute; a power for a while |
-| Entity action | `fulkor_lib:lock_team_swap` | Teams (experimental): no swapping for a while |
+| Entity actions | `fulkor_lib:modify_attribute`, `fulkor_lib:apply_power` | Stacking / timed buffs on any attribute or a power for a duration |
+| Entity action | `fulkor_lib:lock_team_swap` | Teams: no swapping for a duration |
 | Energy | action `fulkor_lib:modify_energy` (instant or particles), condition `fulkor_lib:energy`, expression values `genshin_energy` / `genshin_energy_max` | Give / read anyone's burst energy (section 5) |
-| Expressions | values `genshin_energy`, `genshin_energy_max` (+ `actor_` / `target_`), stats via `attribute[fulkor_lib:...]` | Every Fulkor value and expression field (section 5, "Expressions with Fulkor Lib") |
+| Expressions | values `genshin_energy`, `genshin_energy_max` (+ `actor_` / `target_`), stats via `attribute[fulkor_lib:...]` | Every fulkor_lib value and expression field (section 5, "Expressions with Fulkor Lib") |
 | Entity + bi-entity condition | `fulkor_lib:affected_aura` | Checks an aura (element, Quicken, gauge) and Frozen (section 14) |
 | Items | `fulkor_lib:primogem`, `wish` | Currencies, kept in each player's wallet (section 23) |
 | Entity actions + condition | `fulkor_lib:unlock_character`, `lock_character`, `has_character` | Owning 4 / 5-star team characters (section 26) |
