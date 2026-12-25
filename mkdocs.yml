@@ -29,7 +29,8 @@ nav:
   - Home: index.md
   - Datapack reference:
       - Overview: datapack/index.md
-      - Core (origin, condition, damage): datapack/core.md
+      - Cheatsheet: datapack/cheatsheet
+      - Core Gameplay: datapack/core.md
       - HUD and icons: datapack/hud.md
       - Elements and reactions: datapack/elements.md
       - Commands and options: datapack/commands.md

@@ -1,42 +1,9 @@
-# Core: origin, condition, damage
+# Core Gameplay
 
-## 1. Requirements
+## Requirements
 
-Minecraft 1.21.1, on Fabric or NeoForge (the same mod file features on both).
-
-### Required
-
-| Mod | Version | Side | What it's for |
-|---|---|---|---|
-| Fabric Loader + Fabric API (Fabric) | Loader 0.20.1+, any Fabric API for 1.21.1 | both | The loader. |
-| NeoForge (NeoForge) | 21.1.265+ | both | The loader. |
-| Apoli (0vergrown's) | 1.132+ | both | Every power type, action, condition and field on this page is an Apoli type. Without Apoli, Fulkor Lib still loads, but none of them exist; only the commands (section 9) and the data files work. |
-| Origins (0vergrown's) | 1.52+ | both | Characters are origins. Teams, the team picker, The Descender, origin / party checks and the wish banners' characters all read Origins' data. |
-
-Versions tested: Apoli 1.139 + Origins 1.53 (Fabric and NeoForge), Apoli 1.150.1 + Origins 1.55 (Fabric).
-
-### Optional (recommended)
-
-All of these are client-side extras: the server doesn't need them, and players without them can still join and
-play; they just miss what the mod adds through them.
-
-| Mod | Version | What it adds | Without it |
-|---|---|---|---|
-| GeckoLib | 4.9+ | Memosprite models and animations (section 25). | Memosprites are invisible (they still work). |
-| AAA Particles (ChloePrime) | 2.2.3 | Effekseer effects: `play_effect`, `stop_effect`, `trigger_effect`, `set_effect_params` (section 17), and the effects of other features that use them (e.g. `projectile_rain`'s `impact_effect`). | Those effects simply don't play. |
-| Mod Menu (Fabric only) | 11.0.5+ | A settings button for Fulkor Lib in the mods list (section 10). On NeoForge the mods list has a Config button already, no extra mod needed. | Change the options in `config/fulkor_lib-client.json` instead. |
-
-A server should install the same mods as its players where it matters (Apoli and Origins on both sides). GeckoLib,
-AAA Particles and Mod Menu can be on the server too; they do nothing there.
-
-### Known clashes (not fully tested)
-
-| Mod | Possible issue |
-|---|---|
-| Iris / OptiFine shaderpacks | `fulkor_lib:screen_color` (the "keep only some colors" screen look) is a post shader; a shaderpack may hide or fight it. |
-| Sound Physics Remastered | `fulkor_lib:sound_filter` and Sound Physics both change sounds through OpenAL filters; they may override each other. |
-
----
+- 1.21.1 Minecraft, on fabric and neoforge, ofc have Fabric API in fabric.
+- It's also heavily recommended to get GeckoLib, AAA Particles, Mod Menu (if fabric), as some features of the mod rely on them
 
 ## 2. Power: `fulkor_lib:genshin_info`
 
